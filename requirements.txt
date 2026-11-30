@@ -1,0 +1,6 @@
+flask
+celery
+redis
+pyyaml
+click
+requests

@@ -1,0 +1,17 @@
+redis:
+  host: localhost
+  port: 6379
+  db: 0
+
+api:
+  host: 0.0.0.0
+  port: 5000
+
+worker:
+  max_retries: 3
+  retry_delay: 5
+
+policies:
+  allowed_task_types: [backup, deploy, cleanup]
+  allowed_priorities: [high, medium, low]
+  blocked_paths: [/, /etc, /boot, /bin, /usr, /var, /root]
